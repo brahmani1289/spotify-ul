@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Spotify</title>
+<style>
+body {
+  background-color: #121212;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+header {
+  background-color: #1DB954;
+  padding: 20px;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  width: 100%;
+}
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background-color: black;
+  padding: 20px;
+}
+.sidebar h1 {
+  color: #1DB954;
+  margin-bottom: 30px;
+}
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+.sidebar ul li {
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.sidebar ul li:hover {
+  background-color: #1DB954;
+}
+.main {
+  flex: 1;
+  padding: 20px;
+}
+.title {
+  font-size: 35px;
+  margin-bottom: 30px;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card {
+  background-color: #181818;
+  width: 250px;
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+.card img {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+button {
+  background-color: #1DB954;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover {
+  background-color: #1ed760;
+}
+</style>
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <h1>Spotify</h1>
+  <ul>
+    <li>Home</li>
+    <li>Search</li>
+    <li>Library</li>
+    <li>Liked Songs</li>
+  </ul>
+</div>
+<div class="main">
+  <header>
+    Spotify Music UI
+  </header>
+  <h1 class="title">Trending Playlists</h1>
+
+  <div class="container">
+    <div class="card">
+      <img src="image1.jpeg" alt="Night Vibes">
+      <h2>Night Vibes</h2>
+      <p>Relaxing music collection</p>
+      <button>Play</button>
+    </div>
+
+    <div class="card">
+      <img src="image2.jpg" alt="Chill Beats">
+      <h2>Chill Beats</h2>
+      <p>Chill songs playlist</p>
+      <button>Play</button>
+    </div>
+
+    <div class="card">
+      <img src="image3.jpg" alt="Top Hits">
+      <h2>Top Hits</h2>
+      <p>Trending songs worldwide</p>
+      <button>Play</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
